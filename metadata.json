@@ -1,0 +1,5 @@
+{
+  "name": "Veo 3 Continuity Director",
+  "description": "AI Director ensuring visual consistency across video generation prompts for Google Veo.",
+  "requestFramePermissions": []
+}
